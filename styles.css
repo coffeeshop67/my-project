@@ -116,3 +116,5 @@ h1 { margin: 11px 0 11px; max-width: 620px; font-family: Georgia, "Times New Rom
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+.address-card { margin-top: 14px; }
