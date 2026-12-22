@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2b1a15" />
+    <meta name="description" content="Coffee menu — browse all six menu pages on your phone." />
+    <meta property="og:title" content="Coffee Menu" />
+    <meta property="og:description" content="Browse the coffee menu from your phone." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/icon.png" />
+    <link rel="icon" type="image/png" href="assets/icon.png" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Coffee Menu</title>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="Coffee menu home">
+          <span class="brand-mark" aria-hidden="true">☕</span>
+          <span>
+            <span class="brand-kicker">COFFEE</span>
+            <span class="brand-name">Menu</span>
+          </span>
+        </a>
+        <button class="share-button" id="shareButton" type="button" aria-label="Share this menu">
+          <span aria-hidden="true">↗</span>
+          <span>Share</span>
+        </button>
+      </header>
+
+      <main id="top">
+        <section class="intro" aria-labelledby="page-title">
+          <p class="eyebrow">A little pause, perfectly poured</p>
+          <h1 id="page-title">Choose your coffee moment.</h1>
+          <p class="intro-copy">Swipe through the menu, or use the page buttons below.</p>
+        </section>
+
+        <section class="viewer" aria-label="Coffee menu pages">
+          <div class="viewer-topline">
+            <span class="viewer-label">MENU PAGES</span>
+            <span class="page-count" id="pageCount">01 / 06</span>
+          </div>
+
+          <div class="menu-track" id="menuTrack" tabindex="0" aria-label="Swipeable menu pages">
+            <article class="menu-page" id="menu-page-1" aria-label="Menu page 1">
+              <img src="menu/menu-page-1.png" alt="Coffee menu page 1" fetchpriority="high" />
+            </article>
+            <article class="menu-page" id="menu-page-2" aria-label="Menu page 2">
+              <img src="menu/menu-page-2.png" alt="Coffee menu page 2" loading="lazy" />
+            </article>
+            <article class="menu-page" id="menu-page-3" aria-label="Menu page 3">
+              <img src="menu/menu-page-3.png" alt="Coffee menu page 3" loading="lazy" />
+            </article>
+            <article class="menu-page" id="menu-page-4" aria-label="Menu page 4">
+              <img src="menu/menu-page-4.png" alt="Coffee menu page 4" loading="lazy" />
+            </article>
+            <article class="menu-page" id="menu-page-5" aria-label="Menu page 5">
+              <img src="menu/menu-page-5.png" alt="Coffee menu page 5" loading="lazy" />
+            </article>
+            <article class="menu-page" id="menu-page-6" aria-label="Menu page 6">
+              <img src="menu/menu-page-6.png" alt="Coffee menu page 6" loading="lazy" />
+            </article>
+          </div>
+
+          <div class="viewer-controls">
+            <button class="nav-button" id="previousButton" type="button" aria-label="Previous menu page">←</button>
+            <div class="dots" id="dots" role="tablist" aria-label="Select a menu page"></div>
+            <button class="nav-button" id="nextButton" type="button" aria-label="Next menu page">→</button>
+          </div>
+        </section>
+
+        <section class="hint-card" aria-label="Menu browsing tip">
+          <span class="hint-icon" aria-hidden="true">✦</span>
+          <div>
+            <strong>Easy on your phone</strong>
+            <p>Pinch to zoom the menu artwork, or open a page full screen for a closer look.</p>
+          </div>
+        </section>
+
+        <section class="hours-card">
+          <span class="hours-label">OPEN DAILY</span>
+          <strong>12:00 PM — 1:00 AM</strong>
+          <span>We’re ready when your coffee mood is.</span>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Freshly made, one cup at a time.</span>
+        <span class="footer-dot" aria-hidden="true">•</span>
+        <span>Scan. Choose. Enjoy.</span>
+      </footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
